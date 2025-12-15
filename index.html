@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+  <title>Rollic Games — kısa süreli oyunlarda odaklı ve akıcı deneyimler</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="rg-header">
+    <div class="rg-header__inner">
+
+      <a href="index.html" class="rg-brand">
+        <span class="rg-brand__name">Rollic Games</span>
+        <span class="rg-brand__badge">Mobile Game Studio</span>
+      </a>
+
+      <nav class="rg-nav">
+        <a href="games.html" class="rg-nav__item">Oyunlar</a>
+        <a href="about.html" class="rg-nav__item">Stüdyo</a>
+        <a href="faq.html" class="rg-nav__item">SSS</a>
+      </nav>
+
+      <div class="rg-controls">
+        <a href="contact.html" class="rg-cta">İletişim</a>
+
+        <button class="rg-burger" aria-label="Menü">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="rg-mobile">
+    <div class="rg-mobile__panel">
+
+      <nav class="rg-mobile__nav">
+        <a href="games.html">Oyunlar</a>
+        <a href="about.html">Stüdyo</a>
+        <a href="faq.html">SSS</a>
+        <a href="contact.html" class="rg-mobile__cta">İletişim</a>
+      </nav>
+
+    </div>
+  </div>
+
+  <main>
+    <section id="hero" class="rg-hero">
+      <div class="rg-hero__wrap">
+
+        <div class="rg-hero__intro">
+          <span class="rg-hero__badge">Rollic Games</span>
+          <span class="rg-hero__type">Mobil Oyun Stüdyosu</span>
+        </div>
+
+        <div class="rg-hero__layout">
+
+          <div class="rg-hero__content">
+            <h1 class="rg-hero__title">
+              Hızlı Oyunlar.<br>
+              Saf Eğlence.
+            </h1>
+
+            <p class="rg-hero__text">
+              Rollic Games, kısa sürede öğrenilen ve tekrar tekrar
+              oynanmak istenen mobil oyunlar geliştirir.
+              Basit mekanikler, güçlü tempo ve anında tatmin
+              odak noktamızdır.
+            </p>
+
+            <div class="rg-hero__actions">
+              <a href="games.html" class="rg-hero__btn rg-hero__btn--main">Oyunları Keşfet</a>
+              <a href="about.html" class="rg-hero__btn rg-hero__btn--alt">Stüdyomuz</a>
+            </div>
+          </div>
+
+          <div class="rg-hero__visual">
+            <div class="rg-hero__glow rg-hero__glow--yellow"></div>
+            <div class="rg-hero__glow rg-hero__glow--green"></div>
+            <div class="rg-hero__glow rg-hero__glow--pink"></div>
+
+            <img src="./images/hero-logo.png" alt="" class="rg-hero__icon">
+          </div>
+
+        </div>
+
+        <div class="rg-hero__stats">
+          <div class="rg-stat">
+            <span class="rg-stat__value" data-value="6">0</span>
+            <span class="rg-stat__label">Oyun</span>
+          </div>
+
+          <div class="rg-stat">
+            <span class="rg-stat__value" data-value="1000000" data-suffix="+">0</span>
+            <span class="rg-stat__label">İndirme</span>
+          </div>
+
+          <div class="rg-stat">
+            <span class="rg-stat__value">Global</span>
+            <span class="rg-stat__label">Oyuncular</span>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+    <section class="rg-philosophy">
+      <div class="rg-philosophy__wrap">
+
+        <div class="rg-philosophy__head">
+          <span class="rg-philosophy__tag">Oyun Yaklaşımımız</span>
+
+          <h2 class="rg-philosophy__title">
+            Kısa Seanslar.<br>
+            Net Hamleler.<br>
+            Güçlü Bağlantı.
+          </h2>
+
+          <p class="rg-philosophy__lead">
+            Rollic Games, mobil oyuncuların dikkat süresini merkezine alır.
+            Her oyun; hızlı kavranan, ritmi yüksek ve
+            tekrar oynama isteği uyandıran bir deneyim olarak tasarlanır.
+          </p>
+        </div>
+
+        <div class="rg-philosophy__systems">
+
+          <div class="rg-system">
+            <span class="rg-system__id">01</span>
+            <h3 class="rg-system__title">Anında Kavrama</h3>
+            <p class="rg-system__text">
+              Oyuncu ilk dokunuşta oyunu anlamalıdır.
+              Karmaşık öğreticiler yerine sezgisel yönlendirme kullanılır.
+            </p>
+          </div>
+
+          <div class="rg-system">
+            <span class="rg-system__id">02</span>
+            <h3 class="rg-system__title">Akışta Kalma</h3>
+            <p class="rg-system__text">
+              Tempo kontrollü şekilde yükselir.
+              Oyuncu zorlanır ama hiçbir zaman kopmaz.
+            </p>
+          </div>
+
+          <div class="rg-system">
+            <span class="rg-system__id">03</span>
+            <h3 class="rg-system__title">Bir Tur Daha</h3>
+            <p class="rg-system__text">
+              Kısa oturumlar, daha iyi sonuç alma motivasyonu yaratır.
+              Her deneme gelişim hissi sunar.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="rg-philosophy__metrics">
+
+          <div class="rg-metric">
+            <span class="rg-metric__value">90s</span>
+            <span class="rg-metric__label">Akışa Giriş</span>
+          </div>
+
+          <div class="rg-metric">
+            <span class="rg-metric__value">3×</span>
+            <span class="rg-metric__label">Motivasyon Katmanı</span>
+          </div>
+
+          <div class="rg-metric">
+            <span class="rg-metric__value">∞</span>
+            <span class="rg-metric__label">Tekrar Oynanabilirlik</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="rg-strengths">
+      <div class="rg-strengths__wrap">
+
+        <div class="rg-strengths__head">
+          <span class="rg-strengths__tag">Tasarım Gücümüz</span>
+          <h2 class="rg-strengths__title">
+            Kısa Oyunlarda<br>
+            Neden Etkiliyiz
+          </h2>
+          <p class="rg-strengths__lead">
+            Rollic Games, kısa süreli mobil oyunlarda hız, kontrol ve
+            tekrar oynanabilirliği bir arada sunan deneyimler tasarlar.
+          </p>
+        </div>
+
+        <div class="rg-strengths__grid">
+
+          <article class="rg-strength">
+            <div class="rg-strength__visual">
+              <img src="images/showcase1.png" alt="">
+              <span class="rg-strength__badge">01</span>
+            </div>
+
+            <div class="rg-strength__body">
+              <h3 class="rg-strength__title">Ritim ve Akış</h3>
+              <p class="rg-strength__text">
+                Oyun temposu kontrollü şekilde yükselir.
+                Oyuncu kısa sürede flow durumuna girer
+                ve oyundan kopmaz.
+              </p>
+
+              <ul class="rg-strength__points">
+                <li>Kademeli tempo</li>
+                <li>Anında yönlendirme</li>
+                <li>Kısa ve yoğun seanslar</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="rg-strength">
+            <div class="rg-strength__visual">
+              <img src="images/showcase2.png" alt="">
+              <span class="rg-strength__badge">02</span>
+            </div>
+
+            <div class="rg-strength__body">
+              <h3 class="rg-strength__title">Net Geri Bildirim</h3>
+              <p class="rg-strength__text">
+                Yapılan her hamle görsel ve mekanik olarak
+                anında hissedilir.
+                Oyuncu kontrolü kaybetmez.
+              </p>
+
+              <ul class="rg-strength__points">
+                <li>Anında tepki</li>
+                <li>Net sonuçlar</li>
+                <li>Davranış yönlendirme</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="rg-strength">
+            <div class="rg-strength__visual">
+              <img src="images/showcase3.png" alt="">
+              <span class="rg-strength__badge">03</span>
+            </div>
+
+            <div class="rg-strength__body">
+              <h3 class="rg-strength__title">Tekrar Oynanabilirlik</h3>
+              <p class="rg-strength__text">
+                Basit kurallar, ustalık gerektiren
+                oyun sistemlerine dönüşür.
+              </p>
+
+              <ul class="rg-strength__points">
+                <li>Kısa döngüler</li>
+                <li>Gelişim hissi</li>
+                <li>Yüksek replay değeri</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="rg-featured">
+      <div class="rg-featured__wrap">
+
+        <div class="rg-featured__head">
+          <span class="rg-featured__tag">Öne Çıkan Oyunlar</span>
+          <h2 class="rg-featured__title">
+            Kısa Seanslar İçin<br>
+            Detaylı Oyun Deneyimleri
+          </h2>
+          <p class="rg-featured__lead">
+            Rollic Games oyunları, birkaç dakikalık molalarda bile
+            net hedefler, güçlü geri bildirim ve yüksek tekrar
+            oynanabilirlik sunacak şekilde tasarlanır.
+          </p>
+        </div>
+
+        <div class="rg-featured__list">
+
+          <article class="rg-gamecard rg-gamecard--merge">
+            <div class="rg-gamecard__media">
+              <img src="images/game1.png" alt="">
+              <div class="rg-gamecard__badges">
+                <span>Puzzle</span>
+                <span>Merge</span>
+              </div>
+            </div>
+
+            <div class="rg-gamecard__content">
+              <div class="rg-gamecard__top">
+                <h3 class="rg-gamecard__title">Digi Merge</h3>
+                <span class="rg-gamecard__rating">★★★★☆ <b>4.4</b></span>
+              </div>
+
+              <p class="rg-gamecard__desc">
+                Digi Merge, sayıları birleştirme mekaniğini
+                stratejik kararlarla harmanlayan bağımlılık
+                yaratan bir bulmaca deneyimi sunar.
+              </p>
+
+              <ul class="rg-gamecard__features">
+                <li>Basit kurallar, derin ilerleme</li>
+                <li>Kısa ama yoğun oyun döngüleri</li>
+                <li>Skor ve gelişim odaklı yapı</li>
+              </ul>
+
+              <div class="rg-gamecard__meta">
+                <span>Tek Dokunuş</span>
+                <span>Offline</span>
+                <span>Yüksek Replay</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="rg-gamecard rg-gamecard--arcade">
+            <div class="rg-gamecard__media">
+              <img src="images/game2.png" alt="">
+              <div class="rg-gamecard__badges">
+                <span>Arcade</span>
+                <span>Reflex</span>
+              </div>
+            </div>
+
+            <div class="rg-gamecard__content">
+              <div class="rg-gamecard__top">
+                <h3 class="rg-gamecard__title">Gecko Out</h3>
+                <span class="rg-gamecard__rating">★★★★☆ <b>4.3</b></span>
+              </div>
+
+              <p class="rg-gamecard__desc">
+                Gecko Out, reflekslere dayalı hızlı oynanışı
+                ve artan zorluk seviyesiyle oyuncuyu sürekli
+                tetikte tutan bir arcade oyunudur.
+              </p>
+
+              <ul class="rg-gamecard__features">
+                <li>Anında tepki veren mekanikler</li>
+                <li>Artan tempo ve risk</li>
+                <li>Kısa, adrenalin dolu seanslar</li>
+              </ul>
+
+              <div class="rg-gamecard__meta">
+                <span>Hızlı Oynanış</span>
+                <span>Tek Elle</span>
+                <span>Global Skor</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="rg-gamecard rg-gamecard--casual">
+            <div class="rg-gamecard__media">
+              <img src="images/game3.png" alt="">
+              <div class="rg-gamecard__badges">
+                <span>Casual</span>
+                <span>Fun</span>
+              </div>
+            </div>
+
+            <div class="rg-gamecard__content">
+              <div class="rg-gamecard__top">
+                <h3 class="rg-gamecard__title">Drop Jelly</h3>
+                <span class="rg-gamecard__rating">★★★★☆ <b>4.1</b></span>
+              </div>
+
+              <p class="rg-gamecard__desc">
+                Drop Jelly, renkli görselleri ve zamanlama
+                odaklı oynanışıyla rahatlatıcı ama
+                dikkat gerektiren bir deneyim sunar.
+              </p>
+
+              <ul class="rg-gamecard__features">
+                <li>Zamanlama ve odak dengesi</li>
+                <li>Rahatlatıcı tempo</li>
+                <li>Herkese uygun oynanış</li>
+              </ul>
+
+              <div class="rg-gamecard__meta">
+                <span>Relax</span>
+                <span>Casual</span>
+                <span>All Ages</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="rg-featured__footer">
+          <a href="games.html" class="rg-featured__more">
+            Tüm Oyunları Gör
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <section class="rg-principles">
+      <div class="rg-principles__wrap">
+
+        <div class="rg-principles__head">
+          <span class="rg-principles__tag">Tasarım Prensipleri</span>
+          <h2 class="rg-principles__title">
+            Kısa Oyunlar.<br>
+            Net Hamleler.<br>
+            Kalıcı Etki.
+          </h2>
+          <p class="rg-principles__lead">
+            Rollic Games’te oyun tasarımı; sezgisel öğrenme,
+            kontrollü tempo ve oyuncunun zamanına saygı
+            üzerine inşa edilir.
+          </p>
+        </div>
+
+        <div class="rg-principles__grid">
+
+          <article class="rg-principle rg-principle--core">
+            <span class="rg-principle__index">01</span>
+            <h3 class="rg-principle__title">Anında His</h3>
+            <p class="rg-principle__text">
+              Oyuncu ilk saniyelerde oyunun tonunu ve
+              beklentisini anlamalıdır. Uzun açıklamalar
+              yerine doğrudan etkileşim tercih edilir.
+            </p>
+          </article>
+
+          <article class="rg-principle">
+            <span class="rg-principle__index">02</span>
+            <h3 class="rg-principle__title">Bilinçli Sistemler</h3>
+            <p class="rg-principle__text">
+              Her mekanik, belirli bir amaca hizmet eder.
+              Sade ama derin yapılar oluşturulur.
+            </p>
+          </article>
+
+          <article class="rg-principle">
+            <span class="rg-principle__index">03</span>
+            <h3 class="rg-principle__title">Oyuncu ile Evrim</h3>
+            <p class="rg-principle__text">
+              Oyuncu davranışları ve geri bildirimler
+              tasarım sürecinin aktif bir parçasıdır.
+            </p>
+          </article>
+
+          <article class="rg-principle">
+            <span class="rg-principle__index">04</span>
+            <h3 class="rg-principle__title">Sağlıklı Tempo</h3>
+            <p class="rg-principle__text">
+              Net hedefler, dengeli zorluk eğrisi ve
+              sürdürülebilir eğlence önceliklidir.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="rg-faq">
+      <div class="rg-faq__wrap">
+
+        <div class="rg-faq__side">
+          <span class="rg-faq__tag">SSS</span>
+          <h2 class="rg-faq__title">
+            Oyunlarımız ve<br>
+            Yaklaşımımız
+          </h2>
+          <p class="rg-faq__lead">
+            Rollic Games, kısa seanslara odaklanan
+            mobil oyunlar geliştirir.
+            Aşağıda en çok merak edilen konuların
+            kısa ve net cevaplarını bulabilirsin.
+          </p>
+        </div>
+
+        <div class="rg-faq__content">
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Rollic Games nasıl bir oyun stüdyosudur?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Rollic Games, hızlı öğrenilen ve tekrar oynanmak
+              istenen mobil oyunlar geliştiren bağımsız
+              bir oyun stüdyosudur. Oyunlarımız sezgisel
+              kontrol, net hedefler ve dengeli tempo üzerine kurulur.
+            </div>
+          </div>
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Oyunlar ücretsiz mi?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Evet. Tüm oyunlarımız ücretsiz olarak
+              indirilebilir ve oynanabilir.
+              Bazı oyunlarda isteğe bağlı reklamlar
+              veya ek içerikler bulunabilir.
+            </div>
+          </div>
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Hesap oluşturmam gerekiyor mu?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Hayır. Çoğu oyunumuz herhangi bir kayıt
+              gerektirmeden anında oynanabilir.
+              İleride isteğe bağlı senkronizasyon
+              özellikleri sunulabilir.
+            </div>
+          </div>
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Oyunlar hangi cihazlarda çalışır?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Oyunlarımız modern Android ve iOS
+              cihazların büyük çoğunluğunda
+              akıcı performans sunacak şekilde
+              optimize edilir.
+            </div>
+          </div>
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Zorluk seviyesi nasıl ayarlanıyor?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Zorluk, oyuncunun ilerleme hızına
+              göre kademeli olarak artar.
+              İlk aşamalar erişilebilir, ilerleyen
+              seviyeler ustalık gerektirir.
+            </div>
+          </div>
+
+          <div class="rg-faq__item">
+            <button class="rg-faq__question">
+              Oyun seansları ne kadar sürer?
+              <span class="rg-faq__toggle"></span>
+            </button>
+            <div class="rg-faq__answer">
+              Oyunlarımız kısa seanslar için
+              tasarlanmıştır. Çoğu oyun döngüsü
+              birkaç dakika içinde tamamlanabilir.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="final-call">
+      <div class="final-call__inner">
+
+        <span class="final-call__label">Rollic Games</span>
+
+        <h2 class="final-call__headline">
+          Kısa Oyunlar.<br>
+          Net Ritim.<br>
+          Saf Eğlence.
+        </h2>
+
+        <p class="final-call__desc">
+          Rollic Games oyunları, günün her anında
+          birkaç dakikalık molaları güçlü ve tatmin
+          edici deneyimlere dönüştürmek için tasarlanır.
+          Hızlı öğren, akışa gir ve kendi ritminde oyna.
+        </p>
+
+        <div class="final-call__actions">
+          <a href="games.html" class="final-call__btn final-call__btn--primary">
+            Oyunları Keşfet
+          </a>
+          <a href="contact.html" class="final-call__btn final-call__btn--outline">
+            İletişime Geç
+          </a>
+        </div>
+
+        <div class="final-call__energy final-call__energy--yellow"></div>
+        <div class="final-call__energy final-call__energy--pink"></div>
+        <div class="final-call__energy final-call__energy--green"></div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="site-end">
+    <div class="site-end__wrap">
+
+      <div class="site-end__brand">
+        <div class="site-end__logo">Rollic Games</div>
+
+        <p class="site-end__about">
+          Rollic Games, kısa süreli ve tekrar oynanabilir
+          mobil oyunlar geliştiren bağımsız bir oyun stüdyosudur.
+          Oyunlarımız, net mekanikler ve dengeli tempo
+          üzerine inşa edilir.
+        </p>
+
+        <a href="mailto:contact@rollicgames.com" class="site-end__mail">
+          contact@rollicgames.com
+        </a>
+      </div>
+
+      <div class="site-end__nav">
+
+        <div class="site-end__group">
+          <span class="site-end__title">Keşfet</span>
+          <a href="index.html">Ana Sayfa</a>
+          <a href="games.html">Oyunlar</a>
+          <a href="about.html">Stüdyo</a>
+          <a href="faq.html">SSS</a>
+        </div>
+
+        <div class="site-end__group">
+          <span class="site-end__title">İletişim</span>
+          <a href="contact.html">Bize Ulaşın</a>
+          <a href="contact.html">Geri Bildirim</a>
+          <a href="contact.html">İş Birliği</a>
+        </div>
+
+        <div class="site-end__group">
+          <span class="site-end__title">Yasal</span>
+          <a href="privacy.html">Gizlilik Politikası</a>
+          <a href="terms.html">Kullanım Şartları</a>
+          <a href="cookie.html">Çerez Politikası</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="site-end__bottom">
+      <span>© 2025 Rollic Games. Tüm hakları saklıdır.</span>
+      <a href="#hero" class="site-end__top">Yukarı Dön</a>
+    </div>
+  </footer>
+
+</div>
+
+<div class="consent-box" id="consentBox">
+  <div class="consent-box__info">
+    <h4 class="consent-box__title">Çerez Kullanımı</h4>
+    <p class="consent-box__text">
+      Web sitemizin düzgün çalışması için zorunlu çerezler kullanıyoruz.
+      Deneyimi geliştirmek için isteğe bağlı çerezler de kullanılabilir.
+      Detaylar <a href="privacy.html">Gizlilik Politikası</a> sayfasında yer alır.
+    </p>
+  </div>
+
+  <div class="consent-box__actions">
+    <button class="consent-btn consent-btn--ghost" id="consentSettings">
+      Ayarlar
+    </button>
+    <button class="consent-btn consent-btn--outline" id="consentReject">
+      Reddet
+    </button>
+    <button class="consent-btn consent-btn--primary" id="consentAccept">
+      Kabul Et
+    </button>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const counters = document.querySelectorAll('.rg-stat__value[data-value]');
+    const duration = 1400;
+
+    counters.forEach(counter => {
+      const target = Number(counter.dataset.value);
+      const suffix = counter.dataset.suffix || '';
+      const startTime = performance.now();
+
+      function animate(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const value = Math.floor(progress * target);
+
+        counter.textContent = value.toLocaleString('en-US') + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(animate);
+        } else {
+          counter.textContent = target.toLocaleString('en-US') + suffix;
+        }
+      }
+
+      requestAnimationFrame(animate);
+    });
+  });
+</script>
+
+<script src="main.js"></script>
+
+</body>
+</html>
